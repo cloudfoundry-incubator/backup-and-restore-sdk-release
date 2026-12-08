@@ -256,7 +256,7 @@ golang.org/x/tools/internal/typeparams
 golang.org/x/tools/internal/typesinternal
 golang.org/x/tools/internal/versions
 # system-tests v0.0.0 => ../system-tests
-## explicit; go 1.26.11
+## explicit; go 1.26.12
 system-tests/azure
 # system-tests => ../system-tests
 # s3-blobstore-backup-restore => ../s3-blobstore-backup-restore
